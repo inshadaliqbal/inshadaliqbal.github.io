@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Inshad Ali Iqbal — Full-stack & AI engineer. Flutter, Python/FastAPI, React/TypeScript. Projects, live demos and open-source work." />
+  <meta name="description" content="Inshad Ali Iqbal — Full-stack & AI engineer. Flutter, Python/FastAPI, React/TypeScript. Projects, live demos, and a glass-breaking mini-game." />
   <meta name="author" content="Inshad Ali Iqbal" />
-  <meta name="theme-color" content="#07080c" />
+  <meta name="theme-color" content="#060608" />
 
   <meta property="og:title" content="Inshad Ali Iqbal — Full-stack & AI Engineer" />
-  <meta property="og:description" content="Flutter · Python/FastAPI · React/TypeScript. Projects, live demos and open-source work." />
+  <meta property="og:description" content="Flutter · Python/FastAPI · React/TypeScript. Projects, live demos, and a mini-game." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://inshadaliqbal.github.io" />
 
@@ -34,26 +34,27 @@
   <div class="cursor-dot" id="cdot" aria-hidden="true"></div>
   <div class="cursor-ring" id="cring" aria-hidden="true"></div>
 
-  <!-- ===== Background FX ===== -->
+  <!-- ===== Background: light-pools + faint particles + grain ===== -->
+  <div class="lightfield" aria-hidden="true">
+    <span class="pool p1"></span><span class="pool p2"></span>
+    <span class="pool p3"></span><span class="pool p4"></span>
+  </div>
   <canvas id="fx" aria-hidden="true"></canvas>
-  <div class="glow glow-1" aria-hidden="true"></div>
-  <div class="glow glow-2" aria-hidden="true"></div>
-  <div class="grid-floor" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
-  <div class="scanlines" aria-hidden="true"></div>
 
   <!-- ===== Scroll progress + HUD ===== -->
   <div class="scroll-progress" id="prog" aria-hidden="true"></div>
   <nav class="hud-dots" id="hud" aria-label="Section navigation"></nav>
 
   <!-- ===== Nav ===== -->
-  <header class="nav">
+  <header class="nav glass">
     <a href="#top" class="logo" aria-label="Home">IA<span class="logo-slash">//</span></a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#work" data-num="01">work</a>
       <a href="#stack" data-num="02">stack</a>
       <a href="#repos" data-num="03">repos</a>
-      <a href="#contact" data-num="04">contact</a>
+      <a href="#play" data-num="04">play</a>
+      <a href="#contact" data-num="05">contact</a>
     </nav>
     <div class="nav-status"><span class="pulse-dot"></span><span id="clock">--:--:--</span></div>
   </header>
@@ -61,34 +62,32 @@
   <main id="top">
     <!-- ===== HERO ===== -->
     <section class="hero">
-      <span class="corner tl"></span><span class="corner tr"></span>
-      <span class="corner bl"></span><span class="corner br"></span>
-
-      <p class="eyebrow">// FULL-STACK &amp; AI ENGINEER — IND</p>
-      <h1 class="hero-name" data-scramble>INSHAD ALI IQBAL</h1>
-      <div class="hero-role">
-        <span class="role-static">$</span>
-        <span id="roleType" class="role-type"></span><span class="role-caret">▋</span>
-      </div>
-      <p class="hero-bio">
-        I engineer cross-platform apps with <b>Flutter</b>, back-ends with
-        <b>Python / FastAPI + PostgreSQL</b>, and interfaces with <b>React / TypeScript</b>
-        — with a bias toward LLM tooling and trading systems.
-      </p>
-      <div class="hero-cta">
-        <a href="#work" class="btn btn-primary magnetic">View work <span class="arrow">→</span></a>
-        <a href="https://github.com/inshadaliqbal" target="_blank" rel="noopener" class="btn magnetic">GitHub</a>
-        <a href="mailto:inshadaliqbal786@gmail.com" class="btn magnetic">Email</a>
-      </div>
-
-      <div class="hero-readout" aria-hidden="true">
-        <span>LAT 8.5241°N</span><span>LON 76.9366°E</span>
-        <span>SYS <b class="ok">ONLINE</b></span><span id="coord">X:000 Y:000</span>
+      <div class="hero-card glass glass-sweep">
+        <p class="eyebrow">// FULL-STACK &amp; AI ENGINEER — IND</p>
+        <h1 class="hero-name" data-scramble>INSHAD ALI IQBAL</h1>
+        <div class="hero-role">
+          <span class="role-static">$</span>
+          <span id="roleType" class="role-type"></span><span class="role-caret">▋</span>
+        </div>
+        <p class="hero-bio">
+          I engineer cross-platform apps with <b>Flutter</b>, back-ends with
+          <b>Python / FastAPI + PostgreSQL</b>, and interfaces with <b>React / TypeScript</b>
+          — with a bias toward LLM tooling and trading systems.
+        </p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-primary magnetic">View work <span class="arrow">→</span></a>
+          <a href="https://github.com/inshadaliqbal" target="_blank" rel="noopener" class="btn magnetic">GitHub</a>
+          <a href="mailto:inshadaliqbal786@gmail.com" class="btn magnetic">Email</a>
+        </div>
+        <div class="hero-readout" aria-hidden="true">
+          <span>LAT 8.5241°N</span><span>LON 76.9366°E</span>
+          <span>SYS <b class="ok">ONLINE</b></span><span id="coord">X:000 Y:000</span>
+        </div>
       </div>
     </section>
 
     <!-- ===== Marquee ===== -->
-    <div class="marquee" aria-hidden="true">
+    <div class="marquee glass-strip" aria-hidden="true">
       <div class="marquee-track">
         <span>FLUTTER</span><i>◆</i><span>PYTHON</span><i>◆</i><span>FASTAPI</span><i>◆</i>
         <span>REACT</span><i>◆</i><span>TYPESCRIPT</span><i>◆</i><span>POSTGRESQL</span><i>◆</i>
@@ -103,10 +102,10 @@
 
     <!-- ===== Stats ===== -->
     <section class="stats">
-      <div class="stat reveal"><span class="stat-num" data-count="30" data-suffix="+">0</span><span class="stat-label">// repositories</span></div>
-      <div class="stat reveal"><span class="stat-num" data-count="6" data-suffix="">0</span><span class="stat-label">// languages</span></div>
-      <div class="stat reveal"><span class="stat-num" data-count="2" data-suffix="">0</span><span class="stat-label">// live products</span></div>
-      <div class="stat reveal"><span class="stat-num" data-count="3" data-suffix="+">0</span><span class="stat-label">// years building</span></div>
+      <div class="stat glass reveal" style="--i:0"><span class="stat-num" data-count="30" data-suffix="+">0</span><span class="stat-label">// repositories</span></div>
+      <div class="stat glass reveal" style="--i:1"><span class="stat-num" data-count="6" data-suffix="">0</span><span class="stat-label">// languages</span></div>
+      <div class="stat glass reveal" style="--i:2"><span class="stat-num" data-count="2" data-suffix="">0</span><span class="stat-label">// live products</span></div>
+      <div class="stat glass reveal" style="--i:3"><span class="stat-num" data-count="3" data-suffix="+">0</span><span class="stat-label">// years building</span></div>
     </section>
 
     <!-- ===== WORK ===== -->
@@ -127,19 +126,19 @@
         <p class="section-sub">The tools I reach for, by function.</p>
       </div>
       <div class="stack-grid">
-        <div class="stack-card reveal">
+        <div class="stack-card glass glass-sweep reveal" style="--i:0">
           <span class="stack-k">LANGUAGES</span>
           <div class="stack-list"><span>Dart</span><span>Python</span><span>TypeScript</span><span>Kotlin</span><span>JavaScript</span><span>C++</span></div>
         </div>
-        <div class="stack-card reveal">
+        <div class="stack-card glass glass-sweep reveal" style="--i:1">
           <span class="stack-k">FRAMEWORKS</span>
           <div class="stack-list"><span>Flutter</span><span>React</span><span>Next.js</span><span>FastAPI</span><span>Vite</span></div>
         </div>
-        <div class="stack-card reveal">
+        <div class="stack-card glass glass-sweep reveal" style="--i:2">
           <span class="stack-k">BACKEND · DATA</span>
           <div class="stack-list"><span>PostgreSQL</span><span>SQLAlchemy</span><span>REST</span><span>MCP</span><span>APScheduler</span></div>
         </div>
-        <div class="stack-card reveal">
+        <div class="stack-card glass glass-sweep reveal" style="--i:3">
           <span class="stack-k">AI · TOOLING</span>
           <div class="stack-list"><span>LLM apps</span><span>Prompt eng.</span><span>Git</span><span>Vercel</span><span>WebGL</span></div>
         </div>
@@ -159,10 +158,32 @@
       </div>
     </section>
 
+    <!-- ===== PLAYGROUND — Glass Breaker ===== -->
+    <section class="section" id="play">
+      <div class="section-head reveal">
+        <span class="section-idx">04</span>
+        <h2 class="section-title" data-scramble>PLAYGROUND</h2>
+        <p class="section-sub">Glass Breaker — smash the frosted wall. High score saves to your browser.</p>
+      </div>
+      <div class="game glass glass-sweep reveal">
+        <div class="game-hud">
+          <span class="game-stat">SCORE <b id="gb-score">0</b></span>
+          <span class="game-stat">BEST <b id="gb-best">0</b></span>
+          <span class="game-stat">LIVES <b id="gb-lives">3</b></span>
+          <span class="game-msg" id="gb-msg">tap / click to launch</span>
+          <button id="gb-restart" class="btn small magnetic" type="button">↻ Restart</button>
+        </div>
+        <div class="game-canvas-wrap">
+          <canvas id="gb-canvas" role="img" aria-label="Glass Breaker — a Breakout mini-game; use mouse, drag, or arrow keys to move the paddle"></canvas>
+        </div>
+        <p class="game-hint">◆ move: mouse / drag / ← → · launch &amp; pause: space / tap</p>
+      </div>
+    </section>
+
     <!-- ===== CONTACT ===== -->
     <section class="section contact" id="contact">
-      <div class="contact-inner reveal">
-        <span class="section-idx">04</span>
+      <div class="contact-inner glass glass-sweep reveal">
+        <span class="section-idx">05</span>
         <h2 class="contact-title" data-scramble>LET'S BUILD</h2>
         <p class="section-sub">Open to freelance, collaboration and full-time roles.</p>
         <div class="contact-actions">
