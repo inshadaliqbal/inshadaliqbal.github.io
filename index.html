@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Inshad Ali Iqbal — Full-stack & AI developer. Flutter, Python/FastAPI, React/TypeScript. Projects, live demos and open-source work." />
+  <meta name="author" content="Inshad Ali Iqbal" />
+  <meta name="theme-color" content="#23262d" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Inshad Ali Iqbal — Full-stack & AI Developer" />
+  <meta property="og:description" content="Flutter · Python/FastAPI · React/TypeScript. Projects, live demos and open-source work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://inshadaliqbal.github.io" />
+
+  <title>Inshad Ali Iqbal · Full-stack & AI Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Animated background layer -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav-wrap">
+    <nav class="nav neu" aria-label="Primary">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">IA</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#repos">Repos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="neu-btn icon-btn" aria-label="Toggle light / dark theme" title="Toggle theme">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="about">
+      <div class="hero-inner">
+        <div class="avatar neu" aria-hidden="true">
+          <span>IA</span>
+          <span class="status-dot" title="Available for work"></span>
+        </div>
+        <p class="eyebrow reveal">Hi, I'm</p>
+        <h1 class="hero-name reveal">Inshad Ali Iqbal</h1>
+        <h2 class="hero-role reveal">
+          <span class="static-role">I build</span>
+          <span id="typed" class="typed"></span><span class="caret">|</span>
+        </h2>
+        <p class="hero-bio reveal">
+          Full-stack &amp; AI developer from India. I ship cross-platform apps with
+          <b>Flutter</b>, back-ends with <b>Python / FastAPI</b>, and web experiences with
+          <b>React / TypeScript</b> — plus a soft spot for LLM tooling and trading systems.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="neu-btn primary">View my work</a>
+          <a href="https://github.com/inshadaliqbal" target="_blank" rel="noopener" class="neu-btn">
+            <span class="btn-ic">&#9733;</span> GitHub
+          </a>
+          <a href="mailto:inshadaliqbal786@gmail.com" class="neu-btn">Email me</a>
+        </div>
+        <a href="#stats" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats" id="stats" aria-label="At a glance">
+      <div class="stat neu reveal">
+        <span class="stat-num" data-count="30" data-suffix="+">0</span>
+        <span class="stat-label">Repositories</span>
+      </div>
+      <div class="stat neu reveal">
+        <span class="stat-num" data-count="6" data-suffix="">0</span>
+        <span class="stat-label">Languages</span>
+      </div>
+      <div class="stat neu reveal">
+        <span class="stat-num" data-count="2" data-suffix="">0</span>
+        <span class="stat-label">Live products</span>
+      </div>
+      <div class="stat neu reveal">
+        <span class="stat-num" data-count="3" data-suffix="+">0</span>
+        <span class="stat-label">Years building</span>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <h2 class="section-title">Tech <span class="grad">Stack</span></h2>
+        <p class="section-sub">The tools I reach for, grouped by what they do.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card neu reveal">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Dart</span><span class="chip">Python</span>
+            <span class="chip">TypeScript</span><span class="chip">Kotlin</span>
+            <span class="chip">JavaScript</span><span class="chip">C++</span>
+          </div>
+        </div>
+        <div class="skill-card neu reveal">
+          <h3>Frameworks</h3>
+          <div class="chips">
+            <span class="chip">Flutter</span><span class="chip">React</span>
+            <span class="chip">Next.js</span><span class="chip">FastAPI</span>
+            <span class="chip">Vite</span>
+          </div>
+        </div>
+        <div class="skill-card neu reveal">
+          <h3>Backend &amp; Data</h3>
+          <div class="chips">
+            <span class="chip">PostgreSQL</span><span class="chip">SQLAlchemy</span>
+            <span class="chip">REST APIs</span><span class="chip">MCP</span>
+            <span class="chip">APScheduler</span>
+          </div>
+        </div>
+        <div class="skill-card neu reveal">
+          <h3>AI &amp; Tooling</h3>
+          <div class="chips">
+            <span class="chip">LLM apps</span><span class="chip">Prompt eng.</span>
+            <span class="chip">Git</span><span class="chip">Vercel</span>
+            <span class="chip">WebGL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED WORK ================= -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <h2 class="section-title">Featured <span class="grad">Work</span></h2>
+        <p class="section-sub">A curated selection — hand-picked over the raw repo list.</p>
+      </div>
+      <div id="featured-grid" class="work-grid"><!-- injected by script.js --></div>
+    </section>
+
+    <!-- ================= LIVE REPOS ================= -->
+    <section class="section" id="repos">
+      <div class="section-head reveal">
+        <h2 class="section-title">Live <span class="grad">Repositories</span></h2>
+        <p class="section-sub">
+          Pulled live from the GitHub API on page load. Filter by language.
+        </p>
+      </div>
+      <div id="repo-filters" class="repo-filters reveal"><!-- filter chips injected --></div>
+      <div id="repo-grid" class="repo-grid" aria-live="polite">
+        <div class="repo-loading">Fetching repositories…</div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="contact-card neu reveal">
+        <h2 class="section-title">Let's build something</h2>
+        <p class="section-sub">Open to freelance, collaboration and full-time roles.</p>
+        <div class="contact-actions">
+          <a href="mailto:inshadaliqbal786@gmail.com" class="neu-btn primary">inshadaliqbal786@gmail.com</a>
+          <a href="https://github.com/inshadaliqbal" target="_blank" rel="noopener" class="neu-btn">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Inshad Ali Iqbal · Built with soft shadows &amp; a little motion.</p>
+    <a href="#top" class="neu-btn icon-btn back-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
